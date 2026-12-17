@@ -10,7 +10,7 @@ Completed history: see history.md and git log of this file (full pre-cleanup bac
 - Only Stef: delete merged branch `claude/project-thread-h5zamf` in OmniWrench-Tool-Template (cloud cannot delete branches;
   OmniWrench itself has "Automatically delete head branches" on).
 
-## Resting (Stef 2026-12-17: KI-Tools ruhen, focus on other tools) – do NOT delete, do not work on unless Stef asks
+## Resting (Stef 2026-12-17: KI-Tools and connector tests ruhen, focus on other tools) – do NOT delete, do not work on unless Stef asks
 - Phoenix (project hub, questions P1–P10 for Stef), Clank "Projekte" as assistant/project-management hub (mail,
   calendar, meeting summaries; concept for Stef).
 - Speaker profiles: own prominent DSGVO Art. 9 warning with "Ich habe verstanden" before saving profiles permanently.
@@ -23,6 +23,8 @@ Completed history: see history.md and git log of this file (full pre-cleanup bac
   Azure Speech); live model lists for image/music/video boxes; NSFW switch for image prompts.
 - Deadlines to watch: OpenAI TTS successor before 2027-01-06; gpt-4o-transcribe-diarize ends 2027-02-26 (then only
   local speaker matching). MCP later: resources/prompts, subscriptions, OAuth for remote servers.
+- Connector live tests + removing Alpha tags (#19–#23, label "ruht"; Stef 2026-12-17: stay open but rest;
+  Netwrix blocked: no Enterprise Pro).
 - Locales: ai.* keys in dialects only lightly coloured; some non-de/en ai.* texts still say "options". Template repo:
   mention AI SDK.
 
@@ -36,7 +38,7 @@ Completed history: see history.md and git log of this file (full pre-cleanup bac
 - PowerShell -> Python (Stef 2026-10-20): prerequisites (DISM), certificates (CryptoAPI via ctypes), portable updater,
   AD User Lookup via LDAP (would make it Linux-capable). OmniVault PowerShell/SecretManagement connectors stay.
 - Connectors: more password managers (#27: KeePassXC, Passbolt, Psono, Devolutions, Delinea, CyberArk, Pleasant,
-  Azure Key Vault, Keeper); live tests + removing Alpha tags (#19–#23, Netwrix blocked: no Enterprise Pro).
+  Azure Key Vault, Keeper).
 - IconForge more sources (#28). Languages: ja/zh-Hans/RTL, tool locales (#26); native-speaker review (#25).
 - Installer: rpm/AppImage, arm64 Linux, per-user Windows install. Signing deferred (#30, SignPath rejected 2026-10-17).
 - Landing page: enforce HTTPS, Impressum if needed (Stef), tool screenshots in the tool list, German screenshot set.
