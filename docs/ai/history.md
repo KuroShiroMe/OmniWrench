@@ -625,3 +625,5 @@ Stef gab DhcpScopeManager.ps1 v2.3.1 (WinForms) und wollte das komplette Konzept
   Ruleset "main security" has required_status_checks with
   an empty list -> #24 = Stef adds "Sprachdateien und Store", "Starttest Windows", "Starttest Linux".
   Template repo: only stale merged branch claude/project-thread-h5zamf (cloud gets 403 on branch delete).
+- 2026-12-17 (Stef): connector tests #19–#23 stay open but rest (new label "ruht"), #31 closed (obsolete),
+  tool ideas #33–#38 stay open.
