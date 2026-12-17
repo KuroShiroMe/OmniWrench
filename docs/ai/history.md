@@ -617,3 +617,11 @@ Stef gab DhcpScopeManager.ps1 v2.3.1 (WinForms) und wollte das komplette Konzept
   command), media.py api "comfyui" for all kinds, ui/ai_comfyui.py dialog (button in comfyui connection editor, test
   = /system_stats), media-only connections save without model, error texts ai.comfy.err.* (23 locales).
   test_ai_tools 71 (fake ComfyUI). Wiki KI-lokal-mit-Ollama + Pixelizer/Groovitron/Vidcomic; TESTLISTE 12h.
+- 2026-12-17 Clean slate + release 0.9.0 (Stef: "alles auf den neuen Release", KI-Tools ruhen, all tests ticked):
+  PR #71 merged (CI green, head branch auto-deleted). Release notes `.github/release-notes/v0.9.0.md` (changes since
+  v0.8.1: AI assistants, 10 AI tools as preview, server favourites, DNS 1.0.2–1.3.1 fixes/replication, Linux PulseAudio).
+  site/ static version 0.9.0 (script.js reads releases/latest anyway). TESTLISTE emptied (old list at 2c79845),
+  backlog rewritten (open / resting / ideas). Issues closed: #17, #18 (tested), #29 (installer since 0.7.0).
+  Ruleset "main security" has required_status_checks with
+  an empty list -> #24 = Stef adds "Sprachdateien und Store", "Starttest Windows", "Starttest Linux".
+  Template repo: only stale merged branch claude/project-thread-h5zamf (cloud gets 403 on branch delete).

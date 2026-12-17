@@ -354,3 +354,8 @@
 - 2026-10-30: Free local media = ComfyUI (not diffusers in-process: torch on Python 3.14 + GPU setup is ComfyUI's job).
   OmniWrench ships fixed workflows for 4 presets + "ckpt:<file>" for own SD checkpoints; downloads go straight into
   ComfyUI's models folder. Stef tests free methods only; paid providers are for the community to test.
+
+## Focus after 0.9.0 (Stef 2026-12-17)
+- KI-Tools rest: no new work on AI tools/Phoenix unless Stef asks; keep them in the store and the resting list in
+  backlog.md (do not delete). Next work goes to other (non-AI) tools.
+- Clean slate wanted: no open PRs, empty TESTLISTE, every release tagged (Stef pushes tags).
